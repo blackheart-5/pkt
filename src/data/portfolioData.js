@@ -116,6 +116,8 @@ export const experiences = [
     location: "Remote",
     description: [
       "Built a distributed load balancer with consistent hashing and failover, sustaining 5,000+ req/sec under node failures",
+      "Completed a 6-month technical fellowship focused on Data Structures, Graph Algorithms, and Dynamic Programming; enhanced technical interview skills through coaching from Uber Engineers",
+      "Practiced system design through real-world case studies, emphasizing scalability, reliability, and operational efficiency in consumer tech platforms",
     ],
     technologies: ["C++", "Consistent Hashing", "Distributed Systems"],
   },
