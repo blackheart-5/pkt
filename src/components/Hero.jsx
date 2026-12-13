@@ -43,7 +43,8 @@ export default function Hero() {
 
           {/* Bio */}
           <BlurFade delay={0.4} inView>
-            <p className="hero-bio">{personalInfo.bio}</p>
+            <p className="hero-tagline">{personalInfo.tagline}</p>
+            <p className="hero-bio">{personalInfo.subtitle}</p>
           </BlurFade>
 
           {/* CTA buttons */}

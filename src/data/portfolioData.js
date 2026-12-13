@@ -7,12 +7,14 @@ export const personalInfo = {
   title: "Software Developer",
   // Roles cycle in the Hero typing animation — keep at least one
   roles: [
-    "Software Developer",
-    "Computer Science Student",
-    "Problem Solver",
-    "Systems Engineer",
+    "Backend Engineer",
+    "Distributed Systems Builder",
+    "Cloud Engineer on AWS",
+    "Founder of LiveLyn",
   ],
-  bio: "Computer Science student at Michigan State University's Honors College with hands-on experience in backend systems, cloud infrastructure, and AI-powered tools. I love building real solutions — from network security monitors to LLM-powered clinical tools.",
+  tagline: "I build backend systems that stay fast and correct under load.",
+  subtitle: "CS @ Michigan State, graduating May 2027 · Backend · Distributed systems · Cloud infrastructure on AWS",
+  bio: "I build backend systems that stay fast and correct under load. I'm a Computer Science student in Michigan State University's Honors College (B.S., Minor in Business, graduating May 2027) focused on backend engineering, distributed systems, and cloud infrastructure on AWS — from event-driven booking platforms to low-latency matching engines.",
   email: "nanakwame200217@outlook.com",
   github: "https://github.com/blackheart-5",
   linkedin: "https://www.linkedin.com/in/paul-k-tsekpo",
@@ -22,27 +24,46 @@ export const personalInfo = {
 
 // Skills are grouped by category
 export const skills = {
-  "Languages": ["Python", "C", "C++", "JavaScript", "TypeScript", "WebAssembly"],
-  "Frameworks & Data": [
-    "React", "Node.js", "FastAPI", "Flask", "REST APIs", "MongoDB",
-    "SQLite/SQL", "PostgreSQL", "NumPy", "pandas",
+  "Languages": ["Go", "Python", "C", "C++", "JavaScript", "TypeScript", "SQL"],
+  "Cloud (AWS)": [
+    "S3", "IAM", "EC2", "Lambda", "SQS", "SNS", "EventBridge",
+    "CloudWatch", "DynamoDB", "SAM", "CloudFormation",
   ],
-  "Systems & Infrastructure": [
-    "AWS", "Docker", "Linux", "Git", "CI/CD", "System Design",
-    "Object-Oriented Design", "Concurrency", "Wireshark", "Agile",
+  "Backend": [
+    "Node.js", "Express", "Prisma", "FastAPI", "REST APIs",
+    "PostgreSQL", "Supabase", "Stripe",
   ],
-  "Security & Testing": [
-    "Threat Modeling", "Access Control", "Pytest", "GoogleTest", "Performance Optimization",
+  "Distributed Systems": [
+    "Kafka", "Event-Driven Architecture", "Microservices", "Consistent Hashing",
+    "Concurrency", "Optimistic Concurrency Control", "Idempotency",
+  ],
+  "DevOps & Testing": [
+    "Linux", "Git", "GitHub Actions", "CI/CD", "Pytest", "GoogleTest",
+    "Docker", "Terraform", "OpenTelemetry",
   ],
 };
 
 export const coursework = [
-  "Probability & Statistics", "Matrix Algebra", "Multivariable Calculus",
-  "Algorithms & Data Structures", "Operating Systems", "Computer Networks",
-  "Computer Architecture", "Computer Security", "Software Engineering",
+  "Distributed Systems", "Algorithms & Data Structures",
+  "Operating Systems", "Software Engineering Practice",
 ];
 
 export const experiences = [
+  {
+    id: 6,
+    role: "Founder & Developer",
+    company: "LiveLyn",
+    companyUrl: "",
+    period: "August 2026 – Present",
+    location: "East Lansing, MI",
+    description: [
+      "Built an event-driven DJ booking marketplace handling 100+ live bookings, moving email and payment work off the request path into EventBridge and SQS queues consumed by Lambda workers",
+      "Prevented double bookings with concurrency control in ACID transactions, and duplicate Stripe charges with idempotency keys, protecting client payments and DJ schedules",
+      "Instrumented Lambda handlers with OpenTelemetry distributed tracing and CloudWatch metrics, cutting mean time to diagnose failed bookings from 30 to 10 minutes",
+      "Isolated webhooks and payouts into independently scaling Lambdas, provisioned as infrastructure as code with AWS SAM",
+    ],
+    technologies: ["TypeScript", "PostgreSQL", "AWS Lambda", "EventBridge", "SQS", "Stripe", "OpenTelemetry", "AWS SAM"],
+  },
   {
     id: 5,
     role: "Software Security & Assurance Manager | Active Park Assist",
@@ -65,12 +86,12 @@ export const experiences = [
     period: "September 2025 – Present",
     location: "East Lansing, MI",
     description: [
-      "Streamlined Docker multi-environment pipelines with PowerShell automation, improving deployment consistency and reducing environment setup time by 40%",
-      "Enhanced CI/CD pipeline stability via Git version control and code reviews, resolving deployment bugs across multiple environments",
-      "Built an AWS S3 file storage system with access policies, reduced manual backup by 30% under high traffic",
-      "Resolved network and authentication failures using Wireshark and system logs, restoring access for 1000+ users",
+      "Built a FastAPI service that queues ATA/NVMe secure-erase jobs with a polling status endpoint, processing 100+ wipes",
+      "Replaced manual log searches by ingesting system logs and CI results through GitHub webhooks into queryable tables on a relational schema I designed",
+      "Migrated environment and storage setup to Docker and Terraform-managed S3 lifecycle and IAM policies, removing 40% of setup time and 30% of backup overhead",
+      "Diagnosed a production fault affecting 1,000+ users through log and protocol analysis, shortening resolution time 30%",
     ],
-    technologies: ["Docker", "PowerShell", "AWS S3", "Git", "CI/CD"],
+    technologies: ["FastAPI", "Python", "Docker", "Terraform", "AWS S3", "IAM", "GitHub Webhooks", "SQL"],
   },
   {
     id: 2,
@@ -89,33 +110,43 @@ export const experiences = [
   {
     id: 3,
     role: "Software Engineer Fellow",
-    company: "UBER Career Prep",
+    company: "Uber Career Prep",
     companyUrl: "https://www.uber.com",
     period: "January 2025 – December 2025",
     location: "Remote",
     description: [
-      "Completed a fellowship applying C++ and SQL to solve data-structure and system-design problems, deepening understanding of algorithmic trade-offs",
-      "Built a distributed load balancer with consistent hashing and health-check failover, benchmarked at 5,000+ req/sec locally across simulated node failures, using Claude Code to accelerate tradeoff analysis and debugging",
-      "Prototyped a real-time location tracking service handling GPS state updates across 100+ concurrent drivers, implementing efficient data streaming to maintain sub-second update latency",
+      "Built a distributed load balancer with consistent hashing and failover, sustaining 5,000+ req/sec under node failures",
     ],
-    technologies: ["C++", "SQL", "AWS S3", "React", "Claude Code"],
+    technologies: ["C++", "Consistent Hashing", "Distributed Systems"],
   },
   {
     id: 4,
     role: "Undergraduate Teaching Assistant",
     company: "Michigan State University Computer Science Department",
     companyUrl: "https://www.cse.msu.edu",
-    period: "March 2024 – Present",
+    period: "March 2025 – Present",
     location: "East Lansing, MI",
     description: [
-      "Led a team to integrate diagrams of DSA & Object-oriented programming, increasing class participation by 25%",
-      "Implemented Pytest unit tests for coding assessments, validating code consistency across student submissions",
+      "Built a submission server with a CI pipeline that tests student code against expected outputs, used by 400+ students",
+      "Detected hardcoded solutions with randomized inputs, flagging submissions passing fixed cases but failing varied ones",
     ],
-    technologies: ["Python", "Pytest", "DSA", "OOP"],
+    technologies: ["CI/CD", "Python", "Testing", "Linux"],
   },
 ];
 
 export const projects = [
+  {
+    id: 7,
+    title: "Market-Data Engine",
+    description:
+      "A Go streaming engine that detects real-time price anomalies under heavy tick load, processing 13,600 trades/sec across 14 symbols from a Kafka stream and pushing updates over WebSocket. A deterministic replay engine re-runs 640,000+ trades to isolate performance regressions from network noise.",
+    technologies: ["Go", "Kafka", "WebSocket", "AWS"],
+    github: "",
+    liveDemo: "",
+    image: null,
+    video: null,
+    featured: true,
+  },
   {
     id: 1,
     title: "Network-Trace",
@@ -132,8 +163,8 @@ export const projects = [
     id: 2,
     title: "OS-Simulator",
     description:
-      "A C11 system-level simulator implementing deterministic process scheduling, concurrency control, virtual memory, and IPC. Features an SV39-style page table walker, Round-Robin/Stride schedulers, Banker's deadlock detection across up to 8 threads, and a 512-byte ring-buffer pipe. (~200+ hours)",
-    technologies: ["C", "C11", "OS Concepts", "Concurrency", "Virtual Memory"],
+      "A C11 operating-system simulator with virtual memory on a 3-level RISC-V page table that enforces R/W/X permissions during translation and faults on unmapped pages. Coordinates processes with circular-buffer pipe IPC (monotonic counters track unread bytes), Stride CPU scheduling, and Banker's deadlock detection.",
+    technologies: ["C11", "Linux", "RISC-V", "Virtual Memory", "Concurrency"],
     github: "https://github.com/blackheart-5/os-simulator",
     liveDemo: "",
     image: null,
@@ -180,7 +211,7 @@ export const projects = [
     id: 6,
     title: "Limit Order Book Simulator",
     description:
-      "A C++ matching engine sustaining 8.8M orders/sec at 30ns median latency, exposed to Python via pybind11 for order-flow simulation and market impact measurement. Cut cancellation latency 3.3x by replacing hash-based lookups with index-based order tracking.",
+      "A C++ matching engine sustaining 8.8M orders/sec at 30ns median latency, with pybind11 bindings for order-flow simulation. Eliminated hash-lookup bottlenecks, cutting order cancellation latency 3.3x with index-based tracking.",
     technologies: ["C++", "Python", "pybind11"],
     github: "https://github.com/blackheart-5/order_sim",
     liveDemo: "https://order-sim.onrender.com/",
@@ -238,7 +269,7 @@ export const achievements = [
   },
   {
     id: 3,
-    title: "UBER Career Prep Fellowship",
+    title: "Uber Career Prep Fellowship",
     description:
       "Selected for the competitive UBER Career Prep Fellowship, where I collaborated with Uber engineers on scalable distributed systems and deepened expertise in system design.",
     date: "January 2025 – December 2025",

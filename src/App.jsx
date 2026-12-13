@@ -7,15 +7,11 @@ import Stats             from './components/Stats'
 import OpenSource        from './components/OpenSource'
 import Achievements      from './components/Achievements'
 import Contact           from './components/Contact'
-import { BeamsBackground } from './components/ui/beams-background'
 import './App.css'
 
 export default function App() {
   return (
     <div className="app">
-      {/* Fixed canvas beam animation — visible behind all sections */}
-      <BeamsBackground />
-
       <Navbar />
 
       <main>
