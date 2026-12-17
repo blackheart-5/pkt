@@ -7,7 +7,7 @@ const stats = [
   { value: 3,   display: '3.8',  label: 'GPA',                suffix: '',   desc: 'MSU Honors College'      },
   { value: 400, display: null,   label: 'Project Hours',       suffix: '+',  desc: 'on personal builds'      },
   { value: experiences.length, display: null, label: 'Work Experiences',    suffix: '',   desc: 'internships & roles'     },
-  { value: 2,   display: null,   label: 'Open Source PRs',     suffix: '',   desc: 'merged contributions'    },
+  { value: 2,   display: null,   label: 'Open Source PRs',     suffix: '',   desc: 'community contributions' },
 ]
 
 export default function Stats() {

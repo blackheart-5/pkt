@@ -4,7 +4,7 @@
 
 export const personalInfo = {
   name: "Paul Kwame Tsekpo",
-  title: "Software Developer",
+  title: "Software Engineer",
   // Roles cycle in the Hero typing animation — keep at least one
   roles: [
     "Backend Engineer",
@@ -13,8 +13,8 @@ export const personalInfo = {
     "Founder of LiveLyn",
   ],
   tagline: "I build backend systems that stay fast and correct under load.",
-  subtitle: "CS @ Michigan State, graduating May 2027 · Backend · Distributed systems · Cloud infrastructure on AWS",
-  bio: "I build backend systems that stay fast and correct under load. I'm a Computer Science student in Michigan State University's Honors College (B.S., Minor in Business, graduating May 2027) focused on backend engineering, distributed systems, and cloud infrastructure on AWS — from event-driven booking platforms to low-latency matching engines.",
+  subtitle: "CS @ Michigan State, graduating May 2027 · Backend · Distributed Systems · AWS",
+  bio: "I build backend systems that stay fast and correct under load. I'm a Computer Science student in Michigan State University's Honors College, pursuing a B.S. in Computer Science with a Minor in Business and graduating in May 2027. My work spans backend engineering, distributed systems, systems programming, and cloud infrastructure on AWS.",
   email: "nanakwame200217@outlook.com",
   github: "https://github.com/blackheart-5",
   linkedin: "https://www.linkedin.com/in/paul-k-tsekpo",
@@ -24,28 +24,30 @@ export const personalInfo = {
 
 // Skills are grouped by category
 export const skills = {
-  "Languages": ["Go", "Python", "C", "C++", "JavaScript", "TypeScript", "SQL"],
+  "Languages": ["Go", "Python", "C", "C++", "JavaScript", "TypeScript", "SQL", "WebAssembly"],
   "Cloud (AWS)": [
     "S3", "IAM", "EC2", "Lambda", "SQS", "SNS", "EventBridge",
     "CloudWatch", "DynamoDB", "SAM", "CloudFormation",
   ],
   "Backend": [
     "Node.js", "Express", "Prisma", "FastAPI", "REST APIs",
-    "PostgreSQL", "Supabase", "Stripe",
+    "PostgreSQL", "Supabase", "Stripe", "Redis", "Celery",
   ],
   "Distributed Systems": [
-    "Kafka", "Event-Driven Architecture", "Microservices", "Consistent Hashing",
-    "Concurrency", "Optimistic Concurrency Control", "Idempotency",
+    "Kafka", "Event-Driven Architecture", "Consistent Hashing",
+    "Concurrency", "Optimistic Concurrency Control", "Idempotency", "Redpanda",
   ],
   "DevOps & Testing": [
     "Linux", "Git", "GitHub Actions", "CI/CD", "Pytest", "GoogleTest",
-    "Docker", "Terraform", "OpenTelemetry",
+    "Docker", "Terraform", "OpenTelemetry", "Wireshark", "Zeek",
   ],
 };
 
 export const coursework = [
-  "Distributed Systems", "Algorithms & Data Structures",
-  "Operating Systems", "Software Engineering Practice",
+  "Algorithms & Data Structures", "Algorithm Engineering",
+  "Operating Systems", "Computer Networks", "Computer Organization",
+  "Computer Systems", "Software Design", "Discrete Structures",
+  "Information Management & the Cloud", "Probability & Statistics",
 ];
 
 export const experiences = [
@@ -53,16 +55,16 @@ export const experiences = [
     id: 6,
     role: "Founder & Developer",
     company: "LiveLyn",
-    companyUrl: "",
+    companyUrl: "https://github.com/blackheart-5/DJ-platform",
     period: "August 2026 – Present",
     location: "East Lansing, MI",
     description: [
-      "Built an event-driven DJ booking marketplace handling 100+ live bookings, moving email and payment work off the request path into EventBridge and SQS queues consumed by Lambda workers",
-      "Prevented double bookings with concurrency control in ACID transactions, and duplicate Stripe charges with idempotency keys, protecting client payments and DJ schedules",
-      "Instrumented Lambda handlers with OpenTelemetry distributed tracing and CloudWatch metrics, cutting mean time to diagnose failed bookings from 30 to 10 minutes",
-      "Isolated webhooks and payouts into independently scaling Lambdas, provisioned as infrastructure as code with AWS SAM",
+      "Built an event-driven DJ booking marketplace, moving email and payment work off the request path into EventBridge and SQS queues consumed by Lambda workers",
+      "Ensured zero double bookings with transactional overlap checks and a guarded booking state machine in PostgreSQL",
+      "Secured client, artist and admin routes with JWT role guards, hiding others' bookings behind 404 responses",
+      "Resolved 10+ security, payment and database flaws before launch with 9 purpose-built Claude Code subagent configurations",
     ],
-    technologies: ["TypeScript", "PostgreSQL", "AWS Lambda", "EventBridge", "SQS", "Stripe", "OpenTelemetry", "AWS SAM"],
+    technologies: ["TypeScript", "Express", "Prisma", "PostgreSQL", "Next.js", "Stripe", "AWS SAM", "EventBridge", "SQS", "Lambda"],
   },
   {
     id: 5,
@@ -74,9 +76,10 @@ export const experiences = [
     description: [
       "Identified 5 vulnerabilities by analyzing CAN bus spoofing, replay and DoS threats and specifying message authentication and intrusion detection countermeasures",
       "Achieved 100% threat-to-requirement traceability across 3 attack scenarios by leading UML misuse-case threat modeling",
-      "Protected proprietary sponsor materials by implementing role-based, password-protected access to the project platform, restricting confidential assets to authorized stakeholders",
+      "Safeguarded confidential sponsor IP with role-based access controls, limiting sensitive deliverables to authorized stakeholders",
+      "Designed a star-architecture system model in UML domain, use-case and class diagrams, applying object-oriented design principles",
     ],
-    technologies: ["CAN Bus", "Threat Modeling", "UML", "Access Control"],
+    technologies: ["CAN Bus", "Threat Modeling", "TARA", "UML", "Cryptography", "MAC", "RBAC", "Agile"],
   },
   {
     id: 1,
@@ -88,10 +91,10 @@ export const experiences = [
     description: [
       "Built a FastAPI service that queues ATA/NVMe secure-erase jobs with a polling status endpoint, processing 100+ wipes",
       "Replaced manual log searches by ingesting system logs and CI results through GitHub webhooks into queryable tables on a relational schema I designed",
-      "Migrated environment and storage setup to Docker and Terraform-managed S3 lifecycle and IAM policies, removing 40% of setup time and 30% of backup overhead",
-      "Diagnosed a production fault affecting 1,000+ users through log and protocol analysis, shortening resolution time 30%",
+      "Automated Docker builds in PowerShell across 3 environments, cutting setup time 40%",
+      "Restored service for 1,000+ users by diagnosing a production fault with Wireshark packet-level protocol analysis and system logs, cutting resolution time 30%",
     ],
-    technologies: ["FastAPI", "Python", "Docker", "Terraform", "AWS S3", "IAM", "GitHub Webhooks", "SQL"],
+    technologies: ["FastAPI", "Python", "Docker", "PowerShell", "Terraform", "AWS S3", "IAM", "GitHub Actions", "Wireshark"],
   },
   {
     id: 2,
@@ -101,9 +104,9 @@ export const experiences = [
     period: "August 2023 – May 2025",
     location: "East Lansing, MI",
     description: [
-      "Developed an LLM-powered assessment tool in Python using Google Cloud APIs, increasing response throughput by 35% for Alzheimer's memory assessments",
-      "Built a microservice prediction API with Flask and TensorFlow to detect memory decline patterns, improving clinical accuracy by 15%",
-      "Designed an ETL pipeline using SQLite and SQLAlchemy to ingest and normalize 10,000+ patient records, improving diagnostic accuracy by 10%",
+      "Built an LLM-powered clinical assessment tool in Python, turning patient speech into structured Alzheimer's cognitive-assessment outputs and increasing session throughput 35%",
+      "Deployed a TensorFlow model behind a Flask REST API with strict patient-data validation for reliable inference",
+      "Normalized 10,000+ patient records into a queryable SQLite pipeline, reducing researcher data-preparation time 75%",
     ],
     technologies: ["Python", "Google Cloud APIs", "Flask", "TensorFlow", "SQLite", "SQLAlchemy"],
   },
@@ -115,9 +118,9 @@ export const experiences = [
     period: "January 2025 – December 2025",
     location: "Remote",
     description: [
-      "Built a distributed load balancer with consistent hashing and failover, sustaining 5,000+ req/sec under node failures",
-      "Completed a 6-month technical fellowship focused on Data Structures, Graph Algorithms, and Dynamic Programming; enhanced technical interview skills through coaching from Uber Engineers",
-      "Practiced system design through real-world case studies, emphasizing scalability, reliability, and operational efficiency in consumer tech platforms",
+      "Built a distributed load balancer with consistent hashing and health-check failover, benchmarking 5,000+ req/sec locally across simulated backend node failures",
+      "Completed a 6-month technical fellowship focused on data structures, graph algorithms and dynamic programming",
+      "Practiced system design through real-world case studies emphasizing scalability, reliability and operational efficiency",
     ],
     technologies: ["C++", "Consistent Hashing", "Distributed Systems"],
   },
@@ -126,7 +129,7 @@ export const experiences = [
     role: "Undergraduate Teaching Assistant",
     company: "Michigan State University Computer Science Department",
     companyUrl: "https://www.cse.msu.edu",
-    period: "March 2025 – Present",
+    period: "March 2024 – Present",
     location: "East Lansing, MI",
     description: [
       "Built a submission server with a CI pipeline that tests student code against expected outputs, used by 400+ students",
@@ -138,23 +141,71 @@ export const experiences = [
 
 export const projects = [
   {
-    id: 7,
-    title: "Market-Data Engine",
+    id: 8,
+    title: "LiveLyn",
     description:
-      "A Go streaming engine that detects real-time price anomalies under heavy tick load, processing 13,600 trades/sec across 14 symbols from a Kafka stream and pushing updates over WebSocket. A deterministic replay engine re-runs 640,000+ trades to isolate performance regressions from network noise.",
-    technologies: ["Go", "Kafka", "WebSocket", "AWS"],
-    github: "",
+      "An event-driven DJ booking marketplace built with Express, Prisma and PostgreSQL, with JWT role guards and transactional overlap checks. AWS infrastructure in a SAM template moves feed, payment and email work into EventBridge, SQS and Lambda.",
+    technologies: ["TypeScript", "Express", "Prisma", "PostgreSQL", "Next.js", "Stripe", "AWS SAM"],
+    github: "https://github.com/blackheart-5/DJ-platform",
     liveDemo: "",
     image: null,
     video: null,
     featured: true,
   },
   {
+    id: 7,
+    title: "Market-Data Engine",
+    description:
+      "A Go streaming engine that detects real-time price anomalies under heavy tick load, replaying 643,395 trades across 14 symbols and raising 1,062 anomaly alerts. The replay path improves throughput from 1.4k to 13.6k trades/sec using background offset commits.",
+    technologies: ["Go", "Redpanda", "Kafka", "WebSocket", "Docker"],
+    github: "https://github.com/blackheart-5/market-engine",
+    liveDemo: "",
+    image: null,
+    video: null,
+    featured: true,
+  },
+  {
+    id: 9,
+    title: "Institutional Portfolio Engine",
+    description:
+      "A FastAPI and PostgreSQL system that ingests SEC 13F filings, reconstructs institutional portfolios and backtests portfolio holdings against benchmarks without look-ahead bias. NumPy and pandas power Sharpe ratio, drawdown and Fama-French 3-factor analysis.",
+    technologies: ["Python", "FastAPI", "PostgreSQL", "NumPy", "pandas", "Docker"],
+    github: "https://github.com/blackheart-5/fintech",
+    liveDemo: "",
+    image: null,
+    video: null,
+    featured: true,
+  },
+  {
+    id: 10,
+    title: "triage-agent",
+    description:
+      "An Anthropic tool-use agent that investigates Zeek alerts and post-quantum cryptography findings through read-only tools and MITRE ATT&CK. A deterministic verifier rejects unknown evidence IDs and ATT&CK technique IDs before a report is produced.",
+    technologies: ["Python", "Anthropic API", "Zeek", "SQLite", "MITRE ATT&CK"],
+    github: "https://github.com/blackheart-5/triage-agent",
+    liveDemo: "",
+    image: null,
+    video: null,
+    featured: true,
+  },
+  {
+    id: 11,
+    title: "PQCScan",
+    description:
+      "A Python cryptography discovery tool that inventories RSA and ECC keys in TLS certificates and source code, then generates a CycloneDX CBOM with NIST migration mappings for FIPS 203, 204 and 205.",
+    technologies: ["Python", "TLS", "X.509", "Cryptography", "CycloneDX"],
+    github: "https://github.com/blackheart-5/pqcscan",
+    liveDemo: "",
+    image: null,
+    video: null,
+    featured: false,
+  },
+  {
     id: 1,
     title: "Network-Trace",
     description:
-      "A real-time network security monitoring system built in Python using raw ICMP sockets. Detects RTT anomalies, packet loss, and threat intelligence data across distributed nodes via FastAPI streaming. (~400+ hours)",
-    technologies: ["Python", "FastAPI", "ICMP", "D3.js", "ASN/Threat Intelligence"],
+      "A low-latency network monitoring system built in C using raw ICMP sockets. Tracks per-hop RTT, jitter and packet loss, then visualizes routes and enriches hops with ASN, geographic and threat-intelligence data.",
+    technologies: ["C", "ICMP", "Raw Sockets", "D3.js", "FastAPI", "Threat Intelligence"],
     github: "https://github.com/blackheart-5/network_mapping-simulator",
     liveDemo: "https://network-mapping-simulator-frontend.onrender.com/",
     image: null,
@@ -213,10 +264,22 @@ export const projects = [
     id: 6,
     title: "Limit Order Book Simulator",
     description:
-      "A C++ matching engine sustaining 8.8M orders/sec at 30ns median latency, with pybind11 bindings for order-flow simulation. Eliminated hash-lookup bottlenecks, cutting order cancellation latency 3.3x with index-based tracking.",
+      "A C++ matching engine with roughly 30 ns median order-insert latency and pybind11 bindings for order-flow simulation and market-impact measurement. Slot-encoded order IDs accelerate order cancellation 3.3x, from 66.6 ns to 20.1 ns per operation.",
     technologies: ["C++", "Python", "pybind11"],
     github: "https://github.com/blackheart-5/order_sim",
     liveDemo: "https://order-sim.onrender.com/",
+    image: null,
+    video: null,
+    featured: false,
+  },
+  {
+    id: 12,
+    title: "pyproxy",
+    description:
+      "A Python HTTP server and forwarding proxy built on TCP sockets with disk caching and multithreading. Warm-cache requests lower latency, while strict header checks and path resolution block request smuggling and path traversal.",
+    technologies: ["Python", "TCP Sockets", "HTTP/1.1", "Caching", "Concurrency"],
+    github: "https://github.com/blackheart-5/pyproxy",
+    liveDemo: "",
     image: null,
     video: null,
     featured: false,
@@ -242,7 +305,7 @@ export const openSourceContributions = [
     project: "Microsoft MarkItDown",
     repo: "https://github.com/microsoft/markitdown",
     period: "June 2026 – Present",
-    type: "Open-Source Contribution",
+    type: "Open-Source PR - In Review",
     description: [
       "Improved archive-processing security by implementing ZIP validation checks to prevent zip bomb attacks and excessive recursive extraction.",
       "Improved converter maintainability by replacing dynamic configuration passing with a typed context abstraction.",
@@ -279,9 +342,9 @@ export const achievements = [
   },
   {
     id: 4,
-    title: "600+ Hour Independent Project – Network-Trace",
+    title: "400+ Hour Independent Project – Network-Trace",
     description:
-      "Invested 400+ hours building a production-level real-time network security monitoring system from scratch, spanning Python sockets, FastAPI streaming, and threat intelligence enrichment.",
+      "Invested 400+ hours building a real-time network security monitoring system from scratch, spanning C raw sockets, ICMP tracing and threat intelligence enrichment.",
     date: "September 2025 – April 2026",
     icon: "code",
   },
