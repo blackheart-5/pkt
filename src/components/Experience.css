@@ -21,7 +21,7 @@
   border-radius: 50%;
   background: var(--color-primary);
   border: 3px solid var(--bg-primary);
-  box-shadow: 0 0 0 2px var(--color-primary);
+  box-shadow: none;
   flex-shrink: 0;
   z-index: 1;
 }

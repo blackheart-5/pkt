@@ -59,10 +59,8 @@
   --radius-lg: 14px;
   --radius-xl: 20px;
 
-  --shadow-card:       0 1px 2px rgba(15,23,42,0.06), 0 4px 14px rgba(15,23,42,0.06);
-  --shadow-card-hover: 0 8px 24px rgba(15,23,42,0.10), 0 2px 6px rgba(15,23,42,0.06);
-  --shadow-glow-primary:   var(--shadow-card-hover);
-  --shadow-glow-secondary: var(--shadow-card-hover);
+  --shadow-card:       none;
+  --shadow-card-hover: none;
   --transition-default: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
 }
 
