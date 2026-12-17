@@ -55,7 +55,7 @@ export const experiences = [
     id: 6,
     role: "Founder & Developer",
     company: "LiveLyn",
-    companyUrl: "https://livelyn.vercel.app",
+    companyUrl: "https://LiveLynhq.com",
     period: "August 2026 – Present",
     location: "East Lansing, MI",
     description: [
@@ -147,7 +147,7 @@ export const projects = [
       "An event-driven DJ booking marketplace built with Express, Prisma and PostgreSQL, with JWT role guards and transactional overlap checks. AWS infrastructure in a SAM template moves feed, payment and email work into EventBridge, SQS and Lambda.",
     technologies: ["TypeScript", "Express", "Prisma", "PostgreSQL", "Next.js", "Stripe", "AWS SAM"],
     github: "",
-    liveDemo: "https://livelyn.vercel.app",
+    liveDemo: "https://LiveLynhq.com",
     image: null,
     video: null,
     featured: true,
