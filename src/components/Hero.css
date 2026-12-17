@@ -53,10 +53,9 @@
 }
 /* Accent: purple-blue gradient */
 .gradient-text {
-  background: linear-gradient(135deg, #4f46e5 0%, #7c3aed 50%, #2563eb 100%);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  background-clip: text;
+  color: #4f46e5;
+  text-shadow: none;
+  filter: none;
 }
 
 /* Typing role */
@@ -77,6 +76,8 @@
   font-size: inherit;
   line-height: inherit;
   margin: 0;
+  text-shadow: none;
+  filter: none;
 }
 
 /* Tagline */

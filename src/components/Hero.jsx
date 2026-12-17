@@ -17,14 +17,14 @@ export default function Hero() {
         <div className="hero-content">
 
           {/* Name */}
-          <BlurFade delay={0.2} inView>
+          <BlurFade delay={0.2} inView blur="0px">
             <h1 className="hero-name">
               Hi, I'm <span className="gradient-text">{personalInfo.name}</span>
             </h1>
           </BlurFade>
 
           {/* Role — WordRotate from Magic UI */}
-          <BlurFade delay={0.3} inView>
+          <BlurFade delay={0.3} inView blur="0px">
             <div className="hero-role">
               <span className="role-prefix">I'm a&nbsp;</span>
               <WordRotate
